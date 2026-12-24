@@ -1,0 +1,9 @@
+name = "college-study-counts"
+main = "worker.mjs"
+compatibility_date = "2025-01-01"
+[vars]
+SITE_ORIGIN = "https://technolimitdev.github.io"
+[[d1_databases]]
+binding = "DB"
+database_name = "college-study-counts"
+database_id = "REPLACE-WITH-D1-UUID"
